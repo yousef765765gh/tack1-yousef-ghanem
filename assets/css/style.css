@@ -1,0 +1,87 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+body{
+    background:#f5f5f5;
+}
+main{
+    padding: 24px 120px;
+}
+header{
+    padding: 24px 46px;
+    background-color: rgb(42, 42, 147);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    h1{
+        color: white;
+    }
+    ul{
+        list-style: none;
+        li{
+            a {
+                text-decoration: none;
+                color: white;
+            }
+        }
+    }
+    
+}
+
+.controls{
+    margin:35px;
+    padding: 16px;
+    background-color: white;
+    box-shadow:0 0 5px rgba(0,0,0,0.2);
+    border-radius: 16px;
+    text-align: center;
+    input, select{
+        width: 50%;
+        padding:8px;
+        margin:5px;
+        border: 2px rgb(99, 99, 158) solid;
+        border-radius: 4px;
+    }
+}
+
+.books{
+    display:flex;
+    flex-wrap:wrap;
+    justify-content:center;
+    gap:20px;
+    .card{
+    background:white;
+    padding:15px;
+    width:200px;
+    border-radius:8px;
+    box-shadow:0 0 5px rgba(0,0,0,0.2);
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    &:hover{
+        scale: 1.1;
+        transition: 1s all;
+    }
+    .available{
+    color:rgb(72, 179, 72);
+    }
+    .notavailable{
+        color:rgb(247, 31, 31);
+    }
+    .details-btn{
+        text-align: left;
+        border: none;
+        background-color: rgb(245, 238, 238);
+        &:hover{
+            color: rgb(92, 92, 232);
+        }
+    }
+}
+}
+
+button{
+    padding:6px 10px;
+    margin-top:10px;
+}

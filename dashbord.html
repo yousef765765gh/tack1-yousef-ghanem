@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Library Management System</title>
+<link rel="stylesheet" href="./assets/css/dashboard.css">
+</head>
+
+<body>
+    <header>
+        <h1>Library Online</h1>
+        <nav>
+            <ul>
+                <li><a href="./index.html">Back</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <h2>Dashboard:</h2>
+
+        
+            <form id="addBookForm">
+                <h3>Add New Book:</h3>
+                <input type="text" id="titleInput" placeholder="Title" required>
+                <input type="text" id="authorInput" placeholder="Author" required>
+                <select id="categoryInput">
+                    <option value="Programming">Programming</option>
+                    <option value="Science">Science</option>
+                    <option value="History">History</option>
+                </select>
+                <input type="text" id="locationInput" placeholder="Location (optional)">
+                <button type="submit">Add Book</button>
+            </form>
+        <table id="dashboardTable">
+            <thead>
+                <tr>
+                    <th>Title</th>
+                    <th>Author</th>
+                    <th>Category</th>
+                    <th>Status</th>
+                    <th>Action</th>
+                </tr>
+            </thead>
+
+            <tbody id="dashboardBody">
+
+            </tbody>
+
+        </table>
+    </main>
+
+
+
+<script src="assets/ts/script.js"></script>
+<script src="assets/ts/dashboard.js"></script>
+</body>
+</html>

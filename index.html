@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Library Management System</title>
+<link rel="stylesheet" href="./assets/css/style.css">
+</head>
+
+<body>
+    <header>
+        <h1>Library Online</h1>
+        <nav>
+            <ul>
+                <li><a href="./dashbord.html">Dashbord</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <h2>OUR BOOKS:</h2>
+        <div class="controls">
+            <h3>Search:</h3>
+            <input type="text" id="searchInput" placeholder="Search by title or author">
+
+            <select id="categoryFilter">
+                <option value="all">All Categories</option>
+                <option value="Programming">Programming</option>
+                <option value="Science">Science</option>
+                <option value="History">History</option>
+            </select>
+
+        </div>
+
+        <div id="booksContainer" class="books"></div>
+    </main>
+
+
+
+<script  src="assets/ts/script.js"></script>
+
+</body>
+</html>
